@@ -10,7 +10,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       port: 3306,
       username: 'root',
       password: '1306',
-      database: 'db_lojagames',
+      database: 'db_brecho',
       entities: [],
       synchronize: true
     }),
