@@ -1,5 +1,7 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { Categoria } from './categoria/entities/categoria.entity';
+import { CategoriaModule } from './categoria/categoria.module';
 
 
 @Module({
@@ -11,9 +13,10 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       username: 'root',
       password: '1306',
       database: 'db_brecho',
-      entities: [],
+      autoLoadEntities: true,
       synchronize: true
     }),
+    CategoriaModule,
   ],
   controllers: [],
   providers: [],
